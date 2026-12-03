@@ -1,4 +1,4 @@
-`
+```cpp
 #define SENSOR 4
 
 void setup() {
@@ -33,7 +33,7 @@ void loop() {
     analogWrite(5, 0);
     analogWrite(6, 0);
   }
-}`
+}```
 
 
 [Zurück zur Erklärung](code_kanten-bot.md)
