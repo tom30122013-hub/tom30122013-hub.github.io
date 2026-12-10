@@ -11,7 +11,7 @@ dass er nicht mehr von Tischen oder Sonstigem herunterfallen kann!
 
 
 
-## [Der Code](code_kanten-bot.md)
+### [Der Code](code_kanten-bot.md)
 
 
 [Zurück zu den Projekten](die_projekte.md)
