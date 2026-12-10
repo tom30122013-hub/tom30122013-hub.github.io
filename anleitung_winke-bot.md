@@ -1,3 +1,3 @@
 Anleitung
 
-[Zurück zur Projektübersicht](winke-bot.md)
+[Zurück zum Projekt](winke-bot.md)
