@@ -1,3 +1,3 @@
 Anleitung
 
-[Zurück zur Projektübersicht](kanten-bot.md)
+[Zurück zum Projekt](kanten-bot.md)
