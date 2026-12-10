@@ -3,9 +3,9 @@ Hier lernst du wie du deinen FlexiBot so programmierst,
 dass er nicht mehr von Tischen oder Sonstigem herunterfallen kann!
 
 ## Benötigte Materialien:  
-- Vollständiges Grundgestell  
-- 2x Infra-Rot Sensoren  
-- 2x Standard Halterung 
+- Das vollständige Grundgestell  
+- 2 Infra-Rot Sensoren  
+- 2 Standard Halterungen 
 
 ## [Anleitung für Verkabelung und Aufbau](anleitung_kanten-bot.md)
 
