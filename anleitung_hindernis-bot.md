@@ -1,4 +1,4 @@
 Anleitung
 
-[Zurück zur Projektübersicht](hindernis-bot.md)
+[Zurück zum Projekt](hindernis-bot.md)
 
