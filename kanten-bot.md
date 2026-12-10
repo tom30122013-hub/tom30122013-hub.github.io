@@ -7,7 +7,7 @@ dass er nicht mehr von Tischen oder Sonstigem herunterfallen kann!
 - 2 Infra-Rot Sensoren  
 - 2 Standard Halterungen 
 
-## [Anleitung für Verkabelung und Aufbau](anleitung_kanten-bot.md)
+### [Anleitung für Verkabelung und Aufbau](anleitung_kanten-bot.md)
 
 
 
