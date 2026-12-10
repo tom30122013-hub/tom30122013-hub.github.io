@@ -10,4 +10,4 @@
 
 ## [Stl-Dateien](stl-dateien.md)  
 
-## [Bilder-galerie.md](Bilder Galerie)
+## [Bildergalerie](bildergalerie.md)
