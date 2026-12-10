@@ -1,4 +1,4 @@
-- Zuerst musst du alles vor dir hinlegen damit du 
+- Zuerst musst du alles vor dir hinlegen damit du
 alle teile im blick hast die Material liste kennst du ja schon
 1. Lege die Grundplatte offen vor dir hin
 2. Stecke mit den Lego-Pins die servo Halterung an die Grundplatte an
