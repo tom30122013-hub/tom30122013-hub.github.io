@@ -15,5 +15,4 @@
 
 [Weiter zum Code](code_kanten-bot.md)
 
-
 [Zurück zum Projekt](kanten-bot.md)  
