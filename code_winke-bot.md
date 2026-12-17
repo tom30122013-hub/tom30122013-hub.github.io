@@ -52,6 +52,7 @@ void winken() {
 }
 ```
 
+## Gesamtablauf
 
 1. Arduino startet und bereitet die Anschlüsse vor.
 2. Der Roboter fährt eine Sekunde vorwärts.
