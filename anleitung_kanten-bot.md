@@ -1,7 +1,7 @@
 # Aufbau
 1. Schraube die beiden Infrarot-Sensoren auf die Standardhalterungen
-2. Stecke die beiden Sensoren auf die zwei vorderen, herausstehenden Ecken so, dass das vordere "Modul" mit Sender und Empfänger so, dass das "Modul" freies "Sichtfeld"
- auf den Untergrund haben
+2. Stecke die beiden Sensoren auf die zwei vorderen, herausstehenden Ecken so, dass das  "Modul" mit Sender und Empfänger freies "Sichtfeld"
+ auf den Untergrund hat (Die Sensoren müssen mit dem Modul über die vordere Kante ausgerichtet sein)
 
 # Verkabelung
 - Stecke die Kabel der Infrarot-Sensoren wie folgt an die Buchsen mit der Beschriftung "Infrarot 1" und "Infrarot 2" der Platine an:  
