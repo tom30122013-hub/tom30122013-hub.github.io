@@ -53,6 +53,17 @@ void winken() {
 ```
 
 
+1. Arduino startet und bereitet die Anschlüsse vor.
+2. Der Roboter fährt eine Sekunde vorwärts.
+3. Die Motoren werden gestoppt.
+4. Der Servo bewegt sich nach rechts.
+5. Der Servo bewegt sich nach links.
+6. Der Servo kehrt in die Mittelstellung zurück.
+7. Der gesamte Ablauf beginnt erneut.
+
+
+
+
 
 #### [Lösung](loesung_winke-bot.md)
 
