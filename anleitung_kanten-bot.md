@@ -4,7 +4,7 @@
  auf den Untergrund hat (Die Sensoren müssen mit dem Modul über die vordere Kante ausgerichtet sein)
 
 # Verkabelung
-- Stecke die Kabel der Infrarot-Sensoren wie folgt an die Buchsen mit der Beschriftung "Infrarot 1" und "Infrarot 2" der Platine an:  
+Stecke die Kabel der Infrarot-Sensoren wie folgt an die Buchsen mit der Beschriftung "Infrarot 1" und "Infrarot 2" der Platine an:  
 - VCC --> VCC an der Platine
 - GND --> GND an der Platine
 - D0 --> D0 an der Platine
