@@ -2,7 +2,7 @@
 
 ## Bauteile  
 
-![alt text](Platte VogPer.jpg)
+![alt text](Platte_VogPer.jpg)
 
 
 
