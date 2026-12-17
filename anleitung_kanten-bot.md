@@ -12,4 +12,5 @@
 - GND --> GND an der Platine
 - TRIG --> TRIG an der Platine
 - ECHO --> ECHO an der Platine
+
 [Zurück zum Projekt](kanten-bot.md)
