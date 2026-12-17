@@ -1,3 +1,6 @@
+# Aufbau  
+1. 
+
 - Zuerst musst du alles vor dir hinlegen damit du
 alle teile im blick hast die Material liste kennst du ja schon
 1. Lege die Grundplatte offen vor dir hin
