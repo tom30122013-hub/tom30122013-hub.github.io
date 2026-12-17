@@ -6,7 +6,7 @@
 5. So, wir sind Fertig ;)
 
 # Verkabelung
-- wenn du genau hinschaust siehst du Beschriftungen wie auf der Platine beim Ultraschall-Sensor.
+- Stecke die Kabel des Ultraschall-Sensors wie folgt an die Buchsen mit der Beschriftung "Ultraschallsensor" der Platine an:  
 - VCC --> VCC an der Platine
 - GND --> GND an der Platine
 - TRIG --> TRIG an der Platine
