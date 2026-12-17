@@ -1,10 +1,9 @@
 # Aufbau
-1. Stecke die kleine Platte vorne an die Grundplatte an (Bild)
-2. An den äußeren ecken des Ultraschall-Sensors solltest du kleine löcher erkennen können.
-   Die legst du jetzt über die löcher in der kleinen Platte
-3. Stecke da dann die kleinen Schrauben rein (Bild)
-4. Zum Schluss schraubst du Muttern über die Schrauben und drehst sie zu
-5. So wir sind Fertig ;)
+1. Stecke die Halterung für den Sensor(kleine schwarze Platte mit 2 Löchern) vorne an die Grundplatte an (Bild)
+2. An den oberen 2 Ecken des Ultraschall-Sensors solltest du kleine Löcher erkennen können. Diese legst du jetzt über die Löcher in der kleinen Platte
+3. Stecke die beiden kleinen Schrauben durch die Plattesamt dem Ultraschall-Sensor. (Bild)
+4. Schraube Muttern auf die beiden offenen Enden der Schrauben
+5. So, wir sind Fertig ;)
 
 # Verkabelung
 - wenn du genau hinschaust siehst du Beschriftungen wie auf der Platine beim Ultraschall-Sensor.
