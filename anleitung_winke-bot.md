@@ -4,9 +4,9 @@
 
 # Verkabelung  
 Stecke die Kabel des Servo-Motors wie folgt an die Buchsen mit der Beschriftung "Servo-Motor" an der Platine an:  
-Schwarz/Braun --> GND an der Platine  
-Rot --> VCC an der Platine  
-Gelb/Orange --> SIG an der Platine
+- Schwarz/Braun --> GND an der Platine  
+- Rot --> VCC an der Platine  
+- Gelb/Orange --> SIG an der Platine
 
 [Weiter zum Code](code_winke-bot.md)  
 
