@@ -1,16 +1,12 @@
 # Aufbau  
-1. 
+1. Schraube den Servo-Motor an die vorgesehene Halterung und stecke diese an eine der 4 herausstehenden Ecken
+2. Mehr gibt es beim Aufbau von diesem Projekt auch gar nicht ;)
 
-- Zuerst musst du alles vor dir hinlegen damit du
-alle teile im blick hast die Material liste kennst du ja schon
-1. Lege die Grundplatte offen vor dir hin
-2. Stecke mit den Lego-Pins die servo Halterung an die Grundplatte an
-3. platziere den Servo-Motor in die Halterung die du eben dran gebaut hast
-4. Verbinde mit +/- Kabeln den servo Motor mit dem Arduino-UNO an:
-   - GND-GND
-   - V-5V
-   - ...
- 
+# Verkabelung  
+Stecke die Kabel des Servo-Motors wie folgt an die Buchsen mit der Beschriftung "Servo-Motor" an der Platine an:
+Schwarz/Braun --> GND an der Platine
+Rot --> VCC an der Platine
+Gelb/Orange --> SIG an der Platine
 
 [Weiter zum Code](code_winke-bot.md)  
 
