@@ -12,7 +12,7 @@
 - TRIG --> TRIG an der Platine
 - ECHO --> ECHO an der Platine
 
+[Weiter zum Code](code_hindernis-bot.md)
 
 [Zurück zum Projekt](hindernis-bot.md)  
 
-[Weiter zum Code](code_hindernis-bot.md)
