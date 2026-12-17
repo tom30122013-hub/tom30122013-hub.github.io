@@ -4,7 +4,7 @@
    Die legst du jetzt über die löcher in der kleinen Platte
 3. Stecke da dann die kleinen Schrauben rein (Bild)
 4. Zum Schluss schraubst du Muttern über die Schrauben und drehst sie zu
-5. So wir sind Fertig ;=)
+5. So wir sind Fertig ;)
 
 # Verkabelung
 - wenn du genau hinschaust siehst du Beschriftungen wie auf der Platine beim Ultraschall-Sensor.
